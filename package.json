@@ -25,9 +25,7 @@
     "tailwind-merge": "^2.5.5"
   },
   "overrides": {
-    "next": {
-      "postcss": "8.5.34"
-    }
+    "postcss": "$postcss"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
