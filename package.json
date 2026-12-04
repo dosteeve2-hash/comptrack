@@ -24,6 +24,9 @@
     "sonner": "^2.0.7",
     "tailwind-merge": "^2.5.5"
   },
+  "overrides": {
+    "postcss": "$postcss"
+  },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
     "@sentry/nextjs": "^10.69.0",
